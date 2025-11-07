@@ -24,3 +24,76 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* VIP theme */
+:root {
+  --bg: #0b0b0b;
+  --card: #0f1113;
+  --muted: #9aa1a6;
+  --accent1: #ff007f;
+  --accent2: #ff8c00;
+}
+
+html, body, #__next {
+  height: 100%;
+  background: radial-gradient(circle at 10% 10%, rgba(255,0,127,0.06), transparent 10%),
+              linear-gradient(180deg, #070707 0%, #0b0b0b 100%);
+  color: white;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Poppins", "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.container {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* headings gradient */
+h1, h2, h3 {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* cards */
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* navbar avatar */
+.nav-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.06);
+}
+
+/* link accent */
+a.accent {
+  color: white;
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+}
+a.accent:hover {
+  transform: translateY(-2px);
+}
+
+/* footer */
+footer {
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+
+/* small responsive tweaks */
+@media (min-width: 768px) {
+  .name-title { font-size: 2.25rem; }
+}
